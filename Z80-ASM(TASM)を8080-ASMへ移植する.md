@@ -1,5 +1,3 @@
-# Z80 ASM(TASM)を8080 ASMへ移植する
-
 ## 8080用クロスアセンブラについて
 - [The Macoassembla AS](http://john.ccac.rwth-aachen.de:8000/as/)を使用して、CPUを8080でアセンブリ
 ```

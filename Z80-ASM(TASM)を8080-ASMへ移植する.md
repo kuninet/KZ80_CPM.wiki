@@ -1,10 +1,15 @@
-## 8080用クロスアセンブラについて
-- [The Macoassembla AS](http://john.ccac.rwth-aachen.de:8000/as/)を使用して、CPUを8080でアセンブリ
+## このメモの概要
+- TASM (A Table Driven Cross Assembler for the MSDOS)で書かれたZ80アセンブラソースを、ザイログニーモニックのまま8080非対応命令をみつけて修正する場合の手順メモ。(ニッチだw)
+
+## 使用する8080用クロスアセンブラについて
+- [The Macoassembla AS](http://john.ccac.rwth-aachen.de:8000/as/)を使用して、CPUを8080でアセンブリする。
 ```
 $ asl -cpu 8080 -L xxxx.ASM
 ```
+
+## ASで8080ソースだけどZ80ニーモニックを使う場合
 - ソースコードの先頭に以下を追加してザイログニーモニックを許可する
-  - ただしCP命令はCall S,xx命令、JP命令はJP S,xx命令と認識される。
+  - ただしCP命令はCall S,xx命令、JP命令はJP S,xx命令と認識される。(☆★重要)
     - 以下の宣言文を入れても8080命令が通るので、上記2命令は8080命令へ変更する
 ```
 	Z80SYNTAX ON

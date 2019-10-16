@@ -7,4 +7,4 @@
 
 # 参考サイト
 - CP/M on breadboard
-  - http://searle.hostei.com/grant/cpm/
+  - http://zx80.netai.net/grant/cpm/
